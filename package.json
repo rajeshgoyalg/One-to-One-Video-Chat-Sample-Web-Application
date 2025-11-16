@@ -8,21 +8,21 @@
     "start": "node ./server/server.js"
   },
   "devDependencies": {
-    "eslint": "^7.7.0",
-    "eslint-config-airbnb-base": "^14.2.0",
-    "eslint-plugin-import": "^2.22.0"
+    "eslint": "^9.39.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.32.0"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "btoa": "^1.1.2",
     "basic-auth": "^2.0.1",
-    "body-parser": "^1.19.0",
-    "debug": "^4.1.1",
+    "body-parser": "^1.20.3",
+    "debug": "^4.4.3",
     "dotenv": "^8.2.0",
-    "express": "^4.16.2",
-    "morgan": "^1.9.0",
+    "express": "^4.21.2",
+    "morgan": "^1.10.1",
     "http-auth": "^3.2.3",
-    "log4js": "^1.0.1"
+    "log4js": "^6.9.1"
   }
 }
